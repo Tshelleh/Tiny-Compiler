@@ -1,0 +1,11 @@
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\TINY_Compiler.csproj.AssemblyReference.cache
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\JASON_Compiler.Form2.resources
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\JASON_Compiler.Properties.Resources.resources
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\TINY_Compiler.csproj.GenerateResource.cache
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\TINY_Compiler.csproj.CoreCompileInputs.cache
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\JASON_Compiler.exe
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\JASON_Compiler.pdb
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\obj\Debug\TINY_Compiler.Form1.resources
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\bin\Debug\JASON_Compiler.exe.config
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\bin\Debug\JASON_Compiler.exe
+C:\Users\tasne\OneDrive\سطح المكتب\Parser-Template - Studs Versions\JASON_Compiler\bin\Debug\JASON_Compiler.pdb
